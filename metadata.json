@@ -1,0 +1,6 @@
+{
+  "name": "Card Express",
+  "description": "Card Express landing page for gift card verification software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
